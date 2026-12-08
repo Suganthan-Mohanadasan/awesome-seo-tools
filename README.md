@@ -121,6 +121,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [JSBug](https://jsbug.org/) - Free tool for comparing how a webpage looks with and without JavaScript rendering. Shows what search engines and AI bots actually see on JavaScript-heavy sites.
 
 
+- [500Toolbox](https://www.500toolbox.com/) - Free SEO utilities including an Open Graph generator, a UTM link builder and SEO meta checks through an MCP server with 30 tools. Early stage, with real usage: 180 Google clicks in 28 days to 27 Nov 2026.
 ## Rank Tracking
 
 - [AccuRanker](https://www.accuranker.com) - One of the fastest rank trackers out there. On demand ranking updates, SERP feature tracking, and share of voice metrics.
