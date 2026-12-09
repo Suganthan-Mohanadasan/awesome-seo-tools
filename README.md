@@ -244,6 +244,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [Person Schema Generator for Author Pages](https://bethwoodcock.neocities.org/tools/person-schema-generator) - Specifies what is needed for Person schema on Author pages.
 - [Case Study Schema Suite](https://bethwoodcock.neocities.org/tools/case-study-schema-generator) - Connects portfolio pages to individual case studies.
 - [Schemantra](https://schemantra.com) - Validates and monitors your structured data, alerting you when issues crop up.
+- [Digital Scholar Schema Generator](https://digitalscholar.in/schema-generator-tools/) - Free browser forms that generate copyable JSON-LD. The Event form supports online and in-person events and keeps start and end dates and times separate.
 
 ## Page Speed and Core Web Vitals
 
