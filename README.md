@@ -103,6 +103,8 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 
 ## Technical SEO and Site Auditing
 
+- [SEOService.pk](https://www.seoservice.pk/seo-tools.html) - 12 free SEO tools online, including an SEO audit checker, keyword density checker, word counter, meta tag generator and sitemap generator. Free, no sign-up.
+
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - The industry standard desktop crawler. Finds broken links, analyses meta data, generates sitemaps, and visualises site architecture. Free for up to 500 URLs.
 - [Sitebulb](https://sitebulb.com) - Desktop crawler with visual reporting and prioritised hints. The crawl maps and audit recommendations are genuinely useful.
 - [SiteAnalyzer](https://site-analyzer.pro/) - Powerful desktop crawler designed for fast and efficient technical website audits and SEO optimization.
