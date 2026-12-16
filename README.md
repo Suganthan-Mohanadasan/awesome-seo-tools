@@ -376,7 +376,7 @@ I write about organic search, AI, and the tools I build on [suganthan.com](https
 
 | Tool | What it does |
 |---|---|
-| [Google Search Console MCP](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) | Ask Claude questions about your Search Console data. 29 tools, and it runs on your machine |
+| [Google Search Console MCP](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) | Ask Claude questions about your Search Console data, AI Overview and AI Mode clicks included. 36 tools, and it runs on your machine |
 | [BigQuery MCP Server](https://github.com/Suganthan-Mohanadasan/Suganthans-BigQuery-MCP-Server) | The same kind of analysis on your Search Console bulk export, plus GA4 revenue per keyword |
 | [Free SEO tools](https://suganthan.com/free-seo-tools/) | Small browser tools for SEO, structured data and the agentic web, with no sign up |
 
