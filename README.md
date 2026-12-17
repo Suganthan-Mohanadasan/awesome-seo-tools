@@ -264,6 +264,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [Ahrefs SEO Toolbar](https://ahrefs.com/seo-toolbar) - Free extension with SEO metrics, on page data, broken links, and redirect chain info.
 - [Wappalyzer](https://www.wappalyzer.com) - Identifies the CMS, frameworks, analytics, and marketing tools behind any website.
 - [Sprout SEO](https://www.sproutseo.io/) - Free extension for on-page analysis, technical SEO checks, site crawling, Core Web Vitals, and AI search insights that extract query fan-outs from ChatGPT and Gemini plus Google AI Overview citations. SERP integration with Google Trends, location changer, keyword ideas (based on Google Ads data), PAA scraper, and Core Web Vitals correlation. Works across Chrome, Firefox, and Edge.
+- [Cotton](https://www.heycotton.app/for/seo) - Chrome extension that reads rankings twice a day, diffs rival pages, collects forum questions and fills citations one at a time, with you pressing Submit. Free tier with 1,000 credits, paid plans after.
 
 ## Log File Analysis
 
