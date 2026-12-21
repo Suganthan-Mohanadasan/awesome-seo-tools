@@ -244,6 +244,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [Person Schema Generator for Author Pages](https://bethwoodcock.neocities.org/tools/person-schema-generator) - Specifies what is needed for Person schema on Author pages.
 - [Case Study Schema Suite](https://bethwoodcock.neocities.org/tools/case-study-schema-generator) - Connects portfolio pages to individual case studies.
 - [Schemantra](https://schemantra.com) - Validates and monitors your structured data, alerting you when issues crop up.
+- [Schema.org Générateur](https://schema-org-generateur.fr/) - JSON-LD generator (French interface) for product, local business, recipe, event and other types, with a live Google result preview, field-level checks against Google's guidelines, export for WordPress, Shopify and Google Tag Manager, and a tester for existing pages.
 
 ## Page Speed and Core Web Vitals
 
