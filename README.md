@@ -271,6 +271,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [JetOctopus](https://jetoctopus.com) - Cloud based log analyser and crawler. Combines log data with crawl data for deep technical analysis on large sites.
 - [Oncrawl Log Analyser](https://www.oncrawl.com) - Server log analysis alongside crawl data. Gives insights into bot behaviour, crawl frequency, and orphan page discovery.
 - [Botify](https://www.botify.com) - Enterprise platform combining log analysis, crawling, and keyword data. Built for large websites that need to optimise crawl budget and fix indexation issues.
+- [Salience AI Crawler Impact Report](https://salience.com/tools/ai-crawler-impact-report/) - Free browser-based report that reads an Apache, Nginx or CloudFront access log and lists the AI crawlers that read the site, their requests and bandwidth, and the pages they read most. The file is processed in the browser and nothing is uploaded.
 
 ## SEO Automation and Workflows
 
