@@ -317,6 +317,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [SEO Stack](https://www.seo-stack.io) - AI powered GSC replacement that warehouses up to 10 years of Search Console data with no row limits. Conversational AI for querying your data, query counting, click forecasting, NLP content auditing, and custom filters. 4,000+ SEO professionals use it.
 - [SEO Gets](https://seogets.com) - Surfaces 50k rows (vs GSC's 1k limit) with a unified dashboard across all properties. One click topic clustering, content groups, content decay heatmaps, cannibalisation reports, striking distance keywords, and SEO testing. Endorsed by Aleyda Solis, Kevin Indig, and Backlinko.
 - [GSC Wizard](https://www.gscwizard.com) - GSC Wizard is an advanced SEO tool that uses Google OAuth to securely access your Search Console data, offering keyword clustering, traffic forecasting, and A/B testing to boost organic search.
+- [PromoPilot Search Console Analyzer](https://promopilot.link/en/tools/gsc-analyzer.php) - Free, no sign-up and no Google login. Drop a Search Console export (ZIP, CSV or Excel) and get striking distance keywords by click potential, CTR gaps against an expected curve, trends, countries, devices and query clusters. Everything is computed in the browser, so the file never leaves your machine.
 
 ## Documentation and Learning
 
