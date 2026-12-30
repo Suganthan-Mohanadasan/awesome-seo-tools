@@ -89,6 +89,7 @@ Contributions welcome! Please read the [contribution guidelines](#contributing) 
 - [Surfer SEO](https://surferseo.com) - Analyses top ranking pages and scores your content in real time as you write. Looks at keyword density, structure, NLP terms, and content length. Also does topical mapping and SERP analysis.
 - [Clearscope](https://clearscope.io) - Premium content optimisation used by enterprise teams. Analyses top performing content and gives keyword and readability recommendations. Plugs into Google Docs and WordPress.
 - [Frase](https://frase.io) - AI powered platform for research, writing, and optimisation. SERP analysis, content briefs, and an AI writing assistant. Recently added GEO features for AI search engines.
+- [Postbing](https://www.postbing.com/) - Done-for-you auto-blogging and programmatic SEO platform. Plans, writes, and publishes articles with FAQ schema, internal links, and weekly AI visibility tracking across WordPress, Shopify, Webflow, and Git-based sites.
 - [MarketMuse](https://marketmuse.com) - Enterprise content intelligence that audits entire sites, finds content gaps, plans topic clusters, and prioritises what to create or update next.
 - [Page Optimizer Pro](https://pageoptimizer.pro) - Goes beyond basic keyword matching to analyse LSI relationships. Popular with technical SEOs for its depth of analysis.
 - [NeuronWriter](https://neuronwriter.com) - Combines NLP analysis with SERP data for content scoring, competitor analysis, and AI writing suggestions. Accessible pricing.
